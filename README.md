@@ -2,7 +2,7 @@
 
 Pilot study for my MSCA Postdoctoral Fellowship 2027 proposal: **ASRO – Adaptive Spectral Representation Operator** (knowing when to correct spectral concentration in transformers).
 
-Author: Savitha K N. Designed, coded and run by me; all data and models are public. See [EVIDENCE_LOG.md](EVIDENCE_LOG.md).
+Author: Dr.Savitha K N. Study designed, run and analysed by me; code written with the help of an AI assistant (Claude) and checked by me. All data and models are public.
 
 **Question:** inside a vision transformer, the token representations of a layer often concentrate in a few dominant directions. Where does this happen, does it help or hurt the task, and can a cheap test tell which?
 
